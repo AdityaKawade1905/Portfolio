@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Personal Portfolio Website </title>
+</head>
+
+<body>
+    <!-- HEADER DESIGN -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio.</a>
+
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hi, Myself</h3>
+            <h1>Aditya Kawade</h1>
+            <h3>And I'm a <span class="mutiple-text"></span></h3>
+            <p>I am a driven Web Developer specializing in the MERN stack. My focus is on bridging the gap between
+                intuitive frontend design and robust backend architecture. I am passionate about transforming complex
+                challenges into seamless, high-performance digital experiences that make an impact.</p>
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/aditya-kawade/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/AdityaKawade1905" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/aditya.kawade.1257/?hl=en" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100092845122405" target="_blank"><i
+                        class="fa-brands fa-facebook"></i></a>
+            </div>
+            <a href="assets/My_Resume.pdf" download class="btn">Download Resume</a>
+        </div>
+
+        <div class="home-img">
+            <img src="./assets/profiledp.jpeg" alt="">
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION DESIGN -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="assets/aboutpic.jpeg" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>MERN Stack Developer</h3>
+            <p>"I’m a developer who loves turning complex problems into streamlined digital experiences. With a
+                foundation in Computer Engineering and a deep dive into the MERN stack, I’ve spent my time building
+                everything from feature-rich web applications like 'Wanderlust' to hackathon projects aimed at
+                optimizing real-world workflows. I don't just write code; I design systems. With a strong interest in
+                cybersecurity and networking, I ensure that the applications I build are not only fast and responsive
+                but also secure and reliable."</p>
+            <a href="https://www.linkedin.com/in/aditya-kawade/" target="_blank" class="btn">View LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- Skills SECTION DESIGN -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skills-box">
+                <i class="fa-solid fa-code"></i>
+                <h3>Frontend Development</h3>
+                <div class="skills-list">
+                    <ul>
+                        <li>Markup with HTML &amp; JSX</li>
+                        <li>Flexbox, Grid &amp; Responsiveness</li>
+                        <li>Bootstrap Layouts &amp; Components</li>
+                        <li>Tailwind CSS Framework</li>
+                        <li>Core JavaScript &amp; OOP</li>
+                        <li>Async JS — Promises, async/await</li>
+                        <li>DOM &amp; Events, Bubbling &amp; Delegation</li>
+                        <li>Ajax, Axios &amp; Fetch API</li>
+                        <li>Functional React Components &amp; Props</li>
+                        <li>Version Control: Git &amp; GitHub</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-server"></i>
+                <h3>Backend Development</h3>
+                <div class="skills-list">
+                    <ul>
+                        <li>Express, Node.js &amp; npm</li>
+                        <li>REST API Design &amp; Architecture</li>
+                        <li>Routing, Cookies &amp; Sessions</li>
+                        <li>Middlewares Deep Dive</li>
+                        <li>EJS Templating Engine</li>
+                        <li>MVC Architecture Pattern</li>
+                        <li>Client &amp; Server-side Validations</li>
+                        <li>Error Handling &amp; Flash Messages</li>
+                        <li>Authorization &amp; Authentication</li>
+                        <li>Deployment with Render</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="skills-box">
+                <i class="fa-solid fa-database"></i>
+                <h3>Databases</h3>
+                <div class="skills-list">
+                    <ul>
+                        <li>SQL &amp; NoSQL Fundamentals</li>
+                        <li>Dive Deep into MongoDB</li>
+                        <li>Mongo Relationships (One-to-Many, M-to-M)</li>
+                        <li>Mongoose ODM &amp; Schema Design</li>
+                        <li>Querying, Indexing &amp; Aggregation</li>
+                        <li>Data Validation &amp; Integrity</li>
+                        <li>CRUD Operations</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- projects Section design -->
+    <section class="projects" id="projects">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-title"><b>Wanderlust - Travel Booking Platform</b></div>
+                <div class="project-desc">
+                    A comprehensive web application for listing and booking travel properties. Features include user authentication, CRUD functionality for listings, and secure image hosting.
+                    
+                </div>
+
+                <div class="tech-tags">
+                    <span class="tag">EJS</span>
+                    <span class="tag">Bootstrap</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">Express</span>
+                </div>
+                <div class="card-actions">
+                    <a href="https://wanderlust-ibmu.onrender.com/" target="_blank" class="btn btn-primary">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        Live Demo
+                    </a>
+                    <a href="https://github.com/AdityaKawade1905/WanderLust" target="_blank" class="btn btn-outline">
+                        <i class="fa-brands fa-github"></i>
+                        View Code
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title"><b>Simon Says - Memory Logic Game</b></div>
+                <div class="project-desc">An interactive memory game built with vanilla JavaScript. Focuses on dynamic DOM manipulation, state management, and event-driven programming to provide a smooth, responsive user experience.</div>
+                <div class="tech-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">DOM API</span>
+                </div>
+                <div class="card-actions">
+                    <a href="https://simon-says-game1.netlify.app/" target="_blank" class="btn btn-primary">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        Live Demo
+                    </a>
+                    <a href="https://github.com/AdityaKawade1905/Simon-Says-Game" target="_blank" class="btn btn-outline">
+                        <i class="fa-brands fa-github"></i>
+                        View Code
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title"><b>Amazon Homepage Clone</b></div>
+                <div class="project-desc">A high-fidelity replica of the Amazon homepage, focusing on CSS layout techniques, Flexbox/Grid implementation, and responsive design principles to create a seamless user interface.</div>
+                <div class="tech-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">Flexbox</span>
+                    <span class="tag">Responsive Design</span>
+                </div>
+                <div class="card-actions">
+                    <a href="https://amazon-home-page-clone1.netlify.app" target="_blank" class="btn btn-primary">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        Live Demo
+                    </a>
+                    <a href="https://github.com/AdityaKawade1905/Amazon-home-page-clone" target="_blank" class="btn btn-outline">
+                        <i class="fa-brands fa-github"></i>
+                        View Code
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Contact section design -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <form action="#" name="submit-to-google-sheet" id="contact-form">
+            <div class="input-box">
+                <input type="text" name="name" placeholder="Full Name">
+                <input type="email" name="email" placeholder="Email Address">
+            </div>
+
+            <div class="input-box">
+                <input type="number" name="mobile_number" placeholder="Mobile Number">
+                <input type="text" name="email_subject" placeholder="Email Subject">
+            </div>
+            <textarea cols="30" rows="10" name="message" id="contact-message" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+        <span id="msg"></span>
+    </section>
+
+    <!-- Footer Design -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by @adityakawade | All Rights Reserved.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fa-solid fa-angle-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Typed js -->
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+    <!-- Main js -->
+    <script src="main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>"></script>
+
+</body>
+
+</html>
